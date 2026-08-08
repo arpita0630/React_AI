@@ -95,7 +95,7 @@ function usePasswordToggle() {
 const StatCard = ({ label, value, icon: Icon, color }) => (
   <div className="flex flex-col items-center p-4 rounded-xl bg-surface-alt">
     <Icon className={`w-5 h-5 ${color} mb-1`} />
-    <span className="text-xl font-bold text-gov-800">{value ?? '—'}</span>
+    <span className="text-xl font-bold text-teal-700">{value ?? '—'}</span>
     <span className="text-[11px] text-gray-500 font-medium">{label}</span>
   </div>
 );
@@ -225,12 +225,12 @@ const Profile = () => {
                 className="absolute bottom-1 right-1 w-8 h-8 rounded-full bg-white shadow-md border border-gray-200 flex items-center justify-center hover:bg-gov-50 transition-colors"
                 title="Change avatar"
               >
-                <HiCamera className="w-4 h-4 text-gov-600" />
+                <HiCamera className="w-4 h-4 text-teal-600" />
               </button>
             </div>
 
             {/* Name */}
-            <h2 className="text-lg font-bold text-gov-800 mb-0.5">
+            <h2 className="text-lg font-bold text-teal-800 mb-0.5">
               {user.full_name || user.name || 'User'}
             </h2>
 
@@ -261,7 +261,7 @@ const Profile = () => {
                   label="Total Complaints"
                   value={user.total_complaints ?? user.complaints_count ?? 0}
                   icon={HiDocumentText}
-                  color="text-gov-500"
+                  color="text-teal-500"
                 />
                 <StatCard
                   label="Resolved"
@@ -284,8 +284,8 @@ const Profile = () => {
             animate="visible"
           >
             <div className="card p-6 md:p-8">
-              <h2 className="flex items-center gap-2 text-base font-bold text-gov-800 mb-6">
-                <HiPencilSquare className="w-5 h-5 text-gov-500" />
+              <h2 className="flex items-center gap-2 text-base font-bold text-teal-800 mb-6">
+                <HiPencilSquare className="w-5 h-5 text-teal-500" />
                 Edit Profile
               </h2>
 
@@ -432,8 +432,8 @@ const Profile = () => {
             animate="visible"
           >
             <div className="card p-6 md:p-8">
-              <h2 className="flex items-center gap-2 text-base font-bold text-gov-800 mb-6">
-                <HiShieldCheck className="w-5 h-5 text-gov-500" />
+              <h2 className="flex items-center gap-2 text-base font-bold text-indigo-800 mb-6">
+                <HiShieldCheck className="w-5 h-5 text-indigo-500" />
                 Change Password
               </h2>
 
