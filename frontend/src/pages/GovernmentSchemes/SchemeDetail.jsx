@@ -121,8 +121,8 @@ const SectionCard = ({ icon: Icon, title, index, children, className = '' }) => 
     animate="visible"
     className={`card p-6 ${className}`}
   >
-    <h2 className="flex items-center gap-2 text-base font-bold text-gov-800 mb-4">
-      <Icon className="w-5 h-5 text-gov-500" />
+    <h2 className="flex items-center gap-2 text-base font-bold text-gray-800 mb-4">
+      <Icon className="w-5 h-5 text-emerald-500" />
       {title}
     </h2>
     {children}
@@ -135,11 +135,11 @@ const RelatedSchemeCard = ({ scheme }) => (
     to={`/schemes/${scheme.id}`}
     className="card card-hover p-4 block"
   >
-    <h4 className="text-sm font-semibold text-gov-800 mb-1 line-clamp-2">
+    <h4 className="text-sm font-semibold text-gray-800 mb-1 line-clamp-2">
       {scheme.scheme_name || scheme.title || scheme.name}
     </h4>
     {scheme.department && (
-      <span className="badge badge-review text-[10px]">
+      <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700">
         {scheme.department?.name || scheme.department}
       </span>
     )}
