@@ -1,4 +1,4 @@
-# 🏛️ Aavedan-Setu (आवेदन-सेतु)
+# 🏛️ Aavedan-Setu 
 ### *Unified Public Grievance Redressal & Government Schemes Platform*
 
 ![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -159,11 +159,6 @@ npm -v
 
 ---
 
-## 📜 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
 
 <p center="true">
   Made with ❤️ for Citizen Empowerment & Public Governance
