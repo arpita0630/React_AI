@@ -161,7 +161,7 @@ export default function Navbar() {
                         <Link
                           to="/profile"
                           onClick={() => setProfileOpen(false)}
-                          className="flex items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-gov-50 hover:text-gov-700 transition-colors"
+                          className="flex items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-amber-50 hover:text-amber-700 transition-colors"
                         >
                           <HiUserCircle className="h-4 w-4" />
                           Profile
@@ -170,7 +170,7 @@ export default function Navbar() {
                         <Link
                           to="/settings"
                           onClick={() => setProfileOpen(false)}
-                          className="flex items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-gov-50 hover:text-gov-700 transition-colors"
+                          className="flex items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-amber-50 hover:text-amber-700 transition-colors"
                         >
                           <HiCog6Tooth className="h-4 w-4" />
                           Settings
