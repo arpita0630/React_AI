@@ -225,7 +225,7 @@ Landmark: ${data.landmark || ''}`;
                     <div
                       className={`rounded-2xl px-4 py-2.5 text-[13px] leading-relaxed shadow-sm whitespace-pre-line ${
                         msg.sender === 'user'
-                          ? 'bg-gov-600 text-white rounded-br-none'
+                          ? 'bg-violet-600 text-white rounded-br-none'
                           : 'bg-slate-800 text-slate-100 rounded-bl-none border border-slate-700/50'
                       }`}
                     >
@@ -263,9 +263,9 @@ Landmark: ${data.landmark || ''}`;
               {isTyping && (
                 <div className="flex justify-start">
                   <div className="bg-slate-800 border border-slate-700/50 rounded-2xl rounded-bl-none px-4 py-3 flex items-center gap-1 shadow-sm">
-                    <span className="w-1.5 h-1.5 rounded-full bg-gov-400 animate-bounce" style={{ animationDelay: '0ms' }} />
-                    <span className="w-1.5 h-1.5 rounded-full bg-gov-400 animate-bounce" style={{ animationDelay: '150ms' }} />
-                    <span className="w-1.5 h-1.5 rounded-full bg-gov-400 animate-bounce" style={{ animationDelay: '300ms' }} />
+                    <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-bounce" style={{ animationDelay: '0ms' }} />
+                    <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-bounce" style={{ animationDelay: '150ms' }} />
+                    <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-bounce" style={{ animationDelay: '300ms' }} />
                   </div>
                 </div>
               )}
@@ -312,7 +312,7 @@ Landmark: ${data.landmark || ''}`;
                 <button
                   type="submit"
                   disabled={!inputText.trim()}
-                  className="w-8 h-8 rounded-xl bg-gov-600 hover:bg-gov-500 text-white flex items-center justify-center transition disabled:opacity-50"
+                  className="w-8 h-8 rounded-xl bg-violet-600 hover:bg-violet-500 text-white flex items-center justify-center transition-colors disabled:opacity-40"
                 >
                   <SendHorizontal size={14} />
                 </button>
@@ -339,8 +339,8 @@ Landmark: ${data.landmark || ''}`;
             >
               {/* Modal Header */}
               <div className="p-4 border-b border-slate-100 bg-slate-50 flex justify-between items-center">
-                <div className="flex items-center gap-2 text-gov-700 font-bold text-sm">
-                  <Mail size={18} className="text-gov-600 animate-pulse" />
+                <div className="flex items-center gap-2 text-violet-700 font-bold text-sm">
+                  <Mail size={18} className="text-violet-600 animate-pulse" />
                   <span>Official Grievance Email Dispatch Preview</span>
                 </div>
                 <button
@@ -462,7 +462,7 @@ Landmark: ${data.landmark || ''}`;
         onClick={() => setIsOpen((prev) => !prev)}
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
-        className="w-14 h-14 rounded-full bg-gradient-to-br from-gov-600 to-amber-600 hover:from-gov-500 hover:to-amber-500 text-white flex items-center justify-center shadow-lg shadow-gov-600/30 border border-white/10 hover:shadow-xl transition-all"
+        className="w-14 h-14 rounded-full bg-gradient-to-br from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-amber-500 text-white flex items-center justify-center shadow-lg shadow-gov-600/30 border border-white/10 hover:shadow-xl transition-all"
       >
         {isOpen ? <X size={24} /> : <MessageSquare size={24} />}
       </motion.button>
