@@ -232,7 +232,7 @@ export default function ComplaintDetail() {
       <motion.div custom={0} variants={fadeUp} initial="hidden" animate="visible" className="card p-6 mb-5">
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
           <div className="flex-1">
-            <p className="text-xs font-mono font-bold text-gov-500 mb-1">
+            <p className="text-xs font-mono font-bold text-violet-500 mb-1">
               #GOV-{String(complaint_number ?? id).padStart(3, '0')}
             </p>
             <h1 className="text-xl sm:text-2xl font-bold text-gray-900 leading-snug mb-3">
@@ -292,7 +292,7 @@ export default function ComplaintDetail() {
       {/* ── description ── */}
       <motion.div custom={2} variants={fadeUp} initial="hidden" animate="visible" className="card p-6 mb-5">
         <div className="flex items-center gap-2 mb-3">
-          <HiDocumentText className="w-5 h-5 text-gov-600" />
+          <HiDocumentText className="w-5 h-5 text-violet-500" />
           <h2 className="text-base font-semibold text-gray-800">Description</h2>
         </div>
         <p className="text-sm text-gray-700 leading-relaxed whitespace-pre-wrap">
@@ -303,7 +303,7 @@ export default function ComplaintDetail() {
       {/* ── location ── */}
       <motion.div custom={3} variants={fadeUp} initial="hidden" animate="visible" className="card p-6 mb-5">
         <div className="flex items-center gap-2 mb-4">
-          <HiMapPin className="w-5 h-5 text-gov-600" />
+          <HiMapPin className="w-5 h-5 text-violet-500" />
           <h2 className="text-base font-semibold text-gray-800">Location</h2>
         </div>
 
@@ -331,7 +331,7 @@ export default function ComplaintDetail() {
       {/* ── images ── */}
       <motion.div custom={4} variants={fadeUp} initial="hidden" animate="visible" className="card p-6 mb-5">
         <div className="flex items-center gap-2 mb-4">
-          <HiCamera className="w-5 h-5 text-gov-600" />
+          <HiCamera className="w-5 h-5 text-violet-500" />
           <h2 className="text-base font-semibold text-gray-800">
             Images {images.length > 0 && <span className="text-gray-400 font-normal">({images.length})</span>}
           </h2>
@@ -369,7 +369,7 @@ export default function ComplaintDetail() {
       {timeline.length > 0 && (
         <motion.div custom={5} variants={fadeUp} initial="hidden" animate="visible" className="card p-6 mb-5">
           <div className="flex items-center gap-2 mb-5">
-            <HiClock className="w-5 h-5 text-gov-600" />
+            <HiClock className="w-5 h-5 text-violet-500" />
             <h2 className="text-base font-semibold text-gray-800">Status Timeline</h2>
           </div>
 
@@ -393,7 +393,7 @@ export default function ComplaintDetail() {
                   {/* dot */}
                   <div className={`absolute -left-6 top-0.5 w-[22px] h-[22px] rounded-full border-2 flex items-center justify-center ${
                     isLast
-                      ? 'bg-gov-600 border-gov-600 text-white'
+                      ? 'bg-violet-600 border-violet-600 text-white'
                       : 'bg-white border-gray-300 text-gray-400'
                   }`}>
                     <IconComponent className="w-3 h-3" />
@@ -401,7 +401,7 @@ export default function ComplaintDetail() {
 
                   {/* content */}
                   <div className="ml-4 flex-1">
-                    <p className={`text-sm font-semibold ${isLast ? 'text-gov-700' : 'text-gray-700'}`}>
+                    <p className={`text-sm font-semibold ${isLast ? 'text-violet-700' : 'text-gray-700'}`}>
                       {statusName.replace(/_/g, ' ')}
                     </p>
                     {(entry.remarks || entry.comment) && (
@@ -500,7 +500,7 @@ function InfoCard({ icon: Icon, label, value }) {
   return (
     <div className="card p-4">
       <div className="flex items-center gap-2 mb-1">
-        <Icon className="w-4 h-4 text-gov-500" />
+        <Icon className="w-4 h-4 text-violet-500" />
         <span className="text-xs font-medium text-gray-500 uppercase tracking-wide">{label}</span>
       </div>
       <p className="text-sm font-semibold text-gray-800 capitalize">{value}</p>
