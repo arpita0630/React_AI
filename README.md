@@ -12,40 +12,9 @@
 
 ## 📌 Overview
 
-**Aavedan-Setu** is a modern, citizen-centric web application designed to bridge the gap between Indian citizens and public governance. It offers a seamless portal for filing public grievances, tracking complaint statuses in real-time, discovering government welfare schemes, and leveraging AI to draft official complaint documentation.
+**Aavedan-Setu** is a modern, citizen-centric web application designed to bridge the gap between Indian citizens and public governance. 
 
 Built with **React 18**, **Tailwind CSS v4**, **Framer Motion**, and **Chart.js**, the application provides a premium glassmorphic user interface tailored for all screen sizes (laptops, tablets, and mobile devices).
-
----
-
-## ✨ Key Features
-
-### 📊 1. Citizen Analytics Dashboard
-- **Real-Time Stat Cards**: Live counts for total, pending, under-review, and resolved grievances with color-coded visual metrics.
-- **Interactive Visualizations**: Status distribution Doughnut charts and monthly trend Bar charts powered by Chart.js.
-- **Quick Action Launchpad**: One-click navigation to file new grievances, explore welfare schemes, view alerts, and track existing requests.
-- **Recent Activity Feed**: Compact list of recent complaints with instant status badges.
-
-### 📝 2. Public Grievance Management System
-- **Comprehensive Filing**: Submit complaints with detailed category tagging, department mapping, location parameters, and image attachments.
-- **Timeline Tracking**: Step-by-step visual timeline tracking grievance lifecycle from submission to resolution.
-- **Advanced Filtering & Search**: Instant searching with debounced inputs, status dropdowns, priority tags, and sorting controls.
-- **Owner Operations**: Citizens can edit active submissions, delete drafts, or review detailed status logs.
-
-### 📜 3. Welfare Scheme Discovery Engine
-- **Searchable Directory**: Browse central and state welfare initiatives across Education, Agriculture, Healthcare, Housing, and Employment.
-- **Multi-Parametric Filters**: Filter schemes by Department, Indian State/UT, and Category.
-- **Detailed Scheme Insights**: Dedicated views explaining eligibility criteria, required documents, benefit structure, and direct application links.
-
-### 🤖 4. AI-Powered Grievance Assistant
-- **Floating Intelligent Assistant**: Integrated AI chatbot assisting citizens in structuring complaints accurately.
-- **Official Email Draft Preview**: Converts casual text into formal grievance emails formatted for government dispatch.
-- **Interactive Prompts**: Preset guidance for municipal, electricity, water, and road infrastructure issues.
-
-### 🔔 5. Notifications & Alerts Center
-- **Categorized Inbox**: Filter notifications by All or Unread items.
-- **Type-Based Visual Cues**: Custom color-coded indicators for status updates, system announcements, verification notices, and document requests.
-- **Batch Actions**: Mark individual items as read or clear all pending notifications in one click.
 
 ---
 
@@ -78,43 +47,7 @@ Aavedan-Setu uses a curated multi-tier color system matching national branding w
 
 ---
 
-## 📁 Project Structure
 
-```text
-React_AI/
-├── README.md
-└── frontend/
-    ├── public/
-    │   ├── favicon.svg
-    │   └── logo.png
-    ├── src/
-    │   ├── assets/              # Branding logo, map background, card samples
-    │   ├── components/
-    │   │   ├── layout/          # Navbar, Sidebar, Footer, FloatingAI, NotificationBell
-    │   │   └── MapPicker.jsx    # Interactive map selection helper
-    │   ├── context/
-    │   │   └── AuthContext.jsx  # Authentication state & localStorage provider
-    │   ├── data/                # Mock datasets for complaints, schemes, users, notifications
-    │   ├── hooks/               # Custom React hooks (useComplaints, useSchemes, useNotifications)
-    │   ├── pages/
-    │   │   ├── Complaint/       # ComplaintList, MyComplaints, ComplaintDetail, CreateComplaint, EditComplaint
-    │   │   ├── Dashboard/       # Main citizen analytics view & Chart cards
-    │   │   ├── GovernmentSchemes/ # Scheme directory & detailed breakdown
-    │   │   ├── Landing/         # Public hero section, feature showcase & stats
-    │   │   ├── Login/           # Citizen sign-in portal
-    │   │   ├── Notifications/   # Interactive notification center
-    │   │   ├── Profile/         # User information, document verification & password update
-    │   │   └── Register/        # Citizen registration workflow
-    │   ├── services/            # Decoupled mock storage services (auth, complaint, scheme, location, AI)
-    │   ├── utils/               # Formatting helpers, status mappings, state data
-    │   ├── App.jsx              # Routing structure & layered vignette background wrapper
-    │   ├── index.css            # Global CSS tokens, keyframes, scrollbar & glass styles
-    │   └── main.jsx             # React DOM entry point
-    ├── package.json
-    └── vite.config.js
-```
-
----
 
 ## 🚀 Getting Started
 
