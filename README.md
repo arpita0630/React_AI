@@ -18,22 +18,6 @@ Built with **React 18**, **Tailwind CSS v4**, **Framer Motion**, and **Chart.js*
 
 ---
 
-## 🎨 Color Coding & Design System
-
-Aavedan-Setu uses a curated multi-tier color system matching national branding while giving distinct visual identity to every module:
-
-| Module / Component | Color Identity | Visual Treatment |
-| :--- | :--- | :--- |
-| **Brand Base** | 🟠 Amber & Gold (`#d97706`) | Indian emblem accents, hero gradients & glass cards |
-| **Dashboard** | 🔷 Sky (`#0ea5e9`) | Bright blue active highlights & statistical widgets |
-| **Create Complaint** | 🟧 Orange (`#ea580c`) | Vibrant action buttons & file dropzones |
-| **My Complaints** | 🟣 Violet (`#7c3aed`) | Purple complaint badges, timeline nodes & card borders |
-| **All Complaints** | 🟦 Indigo (`#4f46e5`) | Monospace ID tags & department indicators |
-| **Welfare Schemes** | 🟢 Emerald & Teal (`#059669`) | Green department pills & region tags |
-| **Notifications** | 🌹 Rose (`#e11d48`) | Red pulse dots, unread badges & alert tabs |
-| **Profile & Security**| 🩵 Teal (`#0d9488`) | Teal verification highlights & user credentials |
-
----
 
 ## 🛠️ Tech Stack
 
